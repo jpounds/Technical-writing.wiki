@@ -9,3 +9,5 @@ We created this knowledge base to help you start working with ProductName and un
 1. User Guides 
 
 1.1 [Organization Chart: How to Create Organization Chart ](https://github.com/jpounds/Technical-writing/wiki/Organization-Chart:-How-to-Create-an-Organization-Chart)
+
+1.2 

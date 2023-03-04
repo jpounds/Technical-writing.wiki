@@ -11,3 +11,5 @@ We created this knowledge base to help you start working with ProductName and un
 1.1 [Organization Chart: How to Create Organization Chart ](https://github.com/jpounds/Technical-writing/wiki/Organization-Chart:-How-to-Create-an-Organization-Chart)
 
 1.2 [Organization Chart: How to Edit Organization Chart](https://github.com/jpounds/Technical-writing/wiki/Organization-Chart:-How-to-Edit-Organization-Chart)
+
+1.3 [Skill Assessments: How to Add Skills and Skill Groups](https://github.com/jpounds/Technical-writing/wiki/Skill-Assessments:-How-to-Add-Skills-and-Skill-Groups)

@@ -7,3 +7,19 @@ Flat: An organization structure with few levels of middle management between lea
 In this guide, you will learn how to present an organization chart of your company in ProductName.
 
 # Prerequisites
+
+
+# Steps
+Go to the menu > Organization Chart.
+Pick an organization chart template—functional, divisional, or flat—and select the “Create *** Chart” button.
+Pick from the suggested departments or create new ones with the “Create Custom Department” button.
+Select the department leads and members from the corresponding drop-down lists.
+Select the “Finish” button.
+
+# Result
+Your organization's structure is visually represented in ProductName.
+
+Organization-chart
+
+# See also
+[How to edit the Organization chart](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Organization-Chart:-How-to-Edit-Organization-Chart)
